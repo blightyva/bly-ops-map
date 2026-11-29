@@ -1,6 +1,39 @@
 {
-  "updated_utc": "2026-11-29T06:33:44Z",
+  "updated_utc": "2026-11-29T15:50:53Z",
   "flights": [
+    {
+      "key": "3f0de2404608236bb56f19f5db3862fbb29c4d38",
+      "base": "BLY125|WSSS|WBKK|B77W/H-SDE1E2E3FGHIJ2J3J4J5M1RWXY/LB1D1",
+      "callsign": "BLY125",
+      "departure": "WSSS",
+      "destination": "WBKK",
+      "aircraft": "B77W/H-SDE1E2E3FGHIJ2J3J4J5M1RWXY/LB1D1",
+      "first_seen_utc": "2026-11-29T15:50:53Z",
+      "last_seen_utc": "2026-11-29T15:50:53Z",
+      "seen_count": 1
+    },
+    {
+      "key": "8a97190499db053c5d386203abbcce7f5dea1a71",
+      "base": "BLY4302|ENTO|EGPH|A20N/M-SDE2E3FGHIRWXY/LB1",
+      "callsign": "BLY4302",
+      "departure": "ENTO",
+      "destination": "EGPH",
+      "aircraft": "A20N/M-SDE2E3FGHIRWXY/LB1",
+      "first_seen_utc": "2026-11-29T15:50:53Z",
+      "last_seen_utc": "2026-11-29T15:50:53Z",
+      "seen_count": 1
+    },
+    {
+      "key": "c5760608c52b71a22ad708eacf5698bf545fa6af",
+      "base": "BLY15L|EIDW|EGGP|B732/M-SDFGHRWY/C",
+      "callsign": "BLY15L",
+      "departure": "EIDW",
+      "destination": "EGGP",
+      "aircraft": "B732/M-SDFGHRWY/C",
+      "first_seen_utc": "2026-11-29T15:50:53Z",
+      "last_seen_utc": "2026-11-29T15:50:53Z",
+      "seen_count": 1
+    },
     {
       "key": "d6714df55f1fff52d3ac128d8bcbbb8da07055e8",
       "base": "BLY5329|EGNX|LOWI|A20N/M-SDE2E3FGHIRWXY/LB1",
