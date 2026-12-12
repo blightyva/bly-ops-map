@@ -1,6 +1,17 @@
 {
-  "updated_utc": "2026-12-12T03:58:48Z",
+  "updated_utc": "2026-12-12T19:28:23Z",
   "flights": [
+    {
+      "key": "b3c06e3bd202184280bd8de4f605472be8d0c64e",
+      "base": "BLY2212|EIDW|EGCC|L101",
+      "callsign": "BLY2212",
+      "departure": "EIDW",
+      "destination": "EGCC",
+      "aircraft": "L101",
+      "first_seen_utc": "2026-12-12T19:28:23Z",
+      "last_seen_utc": "2026-12-12T19:28:23Z",
+      "seen_count": 1
+    },
     {
       "key": "c95559f00d2fc7ea904ba58195a3fe8b938a65b6",
       "base": "BLY4237|EGPH|LFMN|A20N/M-SDE2E3FGHIRWXY/LB1",
@@ -978,17 +989,6 @@
       "aircraft": "B703/M-SDFHIY/C",
       "first_seen_utc": "2026-09-13T22:58:23Z",
       "last_seen_utc": "2026-09-13T22:58:23Z",
-      "seen_count": 1
-    },
-    {
-      "key": "649a37b376c238e03f44f7cd97ec56f5abab20a4",
-      "base": "BLY3158|EGKK|EGNV|A319/M-SDE3FGHIRWY/LB1",
-      "callsign": "BLY3158",
-      "departure": "EGKK",
-      "destination": "EGNV",
-      "aircraft": "A319/M-SDE3FGHIRWY/LB1",
-      "first_seen_utc": "2026-09-13T15:05:56Z",
-      "last_seen_utc": "2026-09-13T15:05:56Z",
       "seen_count": 1
     }
   ]
