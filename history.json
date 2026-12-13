@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-12T19:28:23Z",
+  "updated_utc": "2026-12-13T08:07:15Z",
   "flights": [
     {
       "key": "b3c06e3bd202184280bd8de4f605472be8d0c64e",
@@ -978,17 +978,6 @@
       "aircraft": "A388/J-ADE2E3GHIJ3J4J5LM1ORVWXY/LB1D1",
       "first_seen_utc": "2026-09-16T20:13:41Z",
       "last_seen_utc": "2026-09-16T20:13:41Z",
-      "seen_count": 1
-    },
-    {
-      "key": "3cbfd123007451b8a177120b31825099eb53ce5a",
-      "base": "BLY84|PHNL|KLAX|B703/M-SDFHIY/C",
-      "callsign": "BLY84",
-      "departure": "PHNL",
-      "destination": "KLAX",
-      "aircraft": "B703/M-SDFHIY/C",
-      "first_seen_utc": "2026-09-13T22:58:23Z",
-      "last_seen_utc": "2026-09-13T22:58:23Z",
       "seen_count": 1
     }
   ]
