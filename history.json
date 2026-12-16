@@ -1,6 +1,17 @@
 {
-  "updated_utc": "2026-12-16T03:55:58Z",
+  "updated_utc": "2026-12-16T15:11:40Z",
   "flights": [
+    {
+      "key": "bbff3c64bedcea020b7d75bc53b749987bbd53d3",
+      "base": "BLY3131|EGPE|EGKK|A20N/M-SDE2E3FGHIRWXY/LB1",
+      "callsign": "BLY3131",
+      "departure": "EGPE",
+      "destination": "EGKK",
+      "aircraft": "A20N/M-SDE2E3FGHIRWXY/LB1",
+      "first_seen_utc": "2026-12-16T15:11:40Z",
+      "last_seen_utc": "2026-12-16T15:11:40Z",
+      "seen_count": 1
+    },
     {
       "key": "b3c06e3bd202184280bd8de4f605472be8d0c64e",
       "base": "BLY2212|EIDW|EGCC|L101",
