@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-15T08:34:46Z",
+  "updated_utc": "2026-12-16T03:55:58Z",
   "flights": [
     {
       "key": "b3c06e3bd202184280bd8de4f605472be8d0c64e",
@@ -956,28 +956,6 @@
       "aircraft": "A321/M-SDE3FGHIRWY/LB1",
       "first_seen_utc": "2026-09-17T16:51:04Z",
       "last_seen_utc": "2026-09-17T16:51:04Z",
-      "seen_count": 1
-    },
-    {
-      "key": "85a32cde8c0dd8a51c9ed073ce0328394b5e9c28",
-      "base": "BLY2414|EGCC|YPPH|A388/J-ADE2E3GHIJ3J4J5LM1ORVWXY/LB1D1",
-      "callsign": "BLY2414",
-      "departure": "EGCC",
-      "destination": "YPPH",
-      "aircraft": "A388/J-ADE2E3GHIJ3J4J5LM1ORVWXY/LB1D1",
-      "first_seen_utc": "2026-09-16T23:01:10Z",
-      "last_seen_utc": "2026-09-16T23:01:10Z",
-      "seen_count": 1
-    },
-    {
-      "key": "06e2b86eebb8aea67c97678960f22d29c8c9bbe0",
-      "base": "BLY2414|EGCC|YPPH|A388/J-ADE2E3GHIJ3J4J5LM1ORVWXY/LB1D1",
-      "callsign": "BLY2414",
-      "departure": "EGCC",
-      "destination": "YPPH",
-      "aircraft": "A388/J-ADE2E3GHIJ3J4J5LM1ORVWXY/LB1D1",
-      "first_seen_utc": "2026-09-16T20:13:41Z",
-      "last_seen_utc": "2026-09-16T20:13:41Z",
       "seen_count": 1
     }
   ]
