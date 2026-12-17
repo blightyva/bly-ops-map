@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17T20:27:10Z",
+  "updated_utc": "2026-12-17T23:47:21Z",
   "flights": [
     {
       "key": "bbff3c64bedcea020b7d75bc53b749987bbd53d3",
@@ -945,17 +945,6 @@
       "aircraft": "B703/M-SDFHIY/C",
       "first_seen_utc": "2026-09-19T00:36:43Z",
       "last_seen_utc": "2026-09-19T00:36:43Z",
-      "seen_count": 1
-    },
-    {
-      "key": "55dec9a214e72474ad6c420988510ab9db54ee3c",
-      "base": "BLY87|CYHZ|EGCC|B703/M-SDFHIY/C",
-      "callsign": "BLY87",
-      "departure": "CYHZ",
-      "destination": "EGCC",
-      "aircraft": "B703/M-SDFHIY/C",
-      "first_seen_utc": "2026-09-18T22:32:32Z",
-      "last_seen_utc": "2026-09-18T22:32:32Z",
       "seen_count": 1
     }
   ]
