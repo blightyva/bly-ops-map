@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-19T18:54:50Z",
+  "updated_utc": "2026-12-19T21:55:25Z",
   "flights": [
     {
       "key": "5fe55c0bb02e51d7dbc1069f76310be88b648e71",
@@ -923,17 +923,6 @@
       "aircraft": "A321/M-SDE3FGHIRWY/LB1",
       "first_seen_utc": "2026-09-22T15:31:01Z",
       "last_seen_utc": "2026-09-22T15:31:01Z",
-      "seen_count": 1
-    },
-    {
-      "key": "8ffed08cfe5348567a75214b26fdb45427f7baaa",
-      "base": "BLY125|EGCC|CYYZ|B77W/H-SDE1E2E3FGHIJ2J3J4J5M1RWXY/LB1D1",
-      "callsign": "BLY125",
-      "departure": "EGCC",
-      "destination": "CYYZ",
-      "aircraft": "B77W/H-SDE1E2E3FGHIJ2J3J4J5M1RWXY/LB1D1",
-      "first_seen_utc": "2026-09-20T20:55:55Z",
-      "last_seen_utc": "2026-09-20T20:55:55Z",
       "seen_count": 1
     }
   ]
