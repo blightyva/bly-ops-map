@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-21T09:38:21Z",
+  "updated_utc": "2026-12-21T19:27:47Z",
   "flights": [
     {
       "key": "c83c67cb2561d36594691fa30d6ea4c5880726e5",
@@ -956,17 +956,6 @@
       "aircraft": "A321/M-SDE3FGHIRWY/LB1",
       "first_seen_utc": "2026-09-22T22:07:06Z",
       "last_seen_utc": "2026-09-22T22:07:06Z",
-      "seen_count": 1
-    },
-    {
-      "key": "19d4e48d97559c6590b744617b0ab436998ac7fd",
-      "base": "BLY3269|EGKK|EPGD|A321/M-SDE3FGHIRWY/LB1",
-      "callsign": "BLY3269",
-      "departure": "EGKK",
-      "destination": "EPGD",
-      "aircraft": "A321/M-SDE3FGHIRWY/LB1",
-      "first_seen_utc": "2026-09-22T15:31:01Z",
-      "last_seen_utc": "2026-09-22T15:31:01Z",
       "seen_count": 1
     }
   ]
