@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-21T19:27:47Z",
+  "updated_utc": "2026-12-22T01:46:47Z",
   "flights": [
     {
       "key": "c83c67cb2561d36594691fa30d6ea4c5880726e5",
@@ -945,17 +945,6 @@
       "aircraft": "E175/M-SDE3GILORVW/S",
       "first_seen_utc": "2026-09-30T02:23:09Z",
       "last_seen_utc": "2026-09-30T02:23:09Z",
-      "seen_count": 1
-    },
-    {
-      "key": "c0fb82da63ec044682dbaf8527c7610d0b221266",
-      "base": "BLY3270|EPGD|EGKK|A321/M-SDE3FGHIRWY/LB1",
-      "callsign": "BLY3270",
-      "departure": "EPGD",
-      "destination": "EGKK",
-      "aircraft": "A321/M-SDE3FGHIRWY/LB1",
-      "first_seen_utc": "2026-09-22T22:07:06Z",
-      "last_seen_utc": "2026-09-22T22:07:06Z",
       "seen_count": 1
     }
   ]
