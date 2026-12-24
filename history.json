@@ -1,6 +1,17 @@
 {
-  "updated_utc": "2026-12-24T14:55:35Z",
+  "updated_utc": "2026-12-24T20:29:37Z",
   "flights": [
+    {
+      "key": "1dd9aeda4d050be2ae06a7d3c886217e1585e42e",
+      "base": "BLY24X|-|-|-",
+      "callsign": "BLY24X",
+      "departure": "-",
+      "destination": "-",
+      "aircraft": "-",
+      "first_seen_utc": "2026-12-24T20:29:37Z",
+      "last_seen_utc": "2026-12-24T20:29:37Z",
+      "seen_count": 1
+    },
     {
       "key": "c83c67cb2561d36594691fa30d6ea4c5880726e5",
       "base": "BLY45C|EGKK|EGJJ|A320/M-SDE3FGHIRWY/LB1",
