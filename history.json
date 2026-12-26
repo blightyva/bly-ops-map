@@ -1,6 +1,17 @@
 {
-  "updated_utc": "2026-12-26T06:12:42Z",
+  "updated_utc": "2026-12-26T13:26:20Z",
   "flights": [
+    {
+      "key": "4251649a3c63c3696fa3ff1f8d160c10b5f9753b",
+      "base": "BLY3207|EGKK|LEBL|A20N/M-SDE2E3FGHIRWXY/LB1",
+      "callsign": "BLY3207",
+      "departure": "EGKK",
+      "destination": "LEBL",
+      "aircraft": "A20N/M-SDE2E3FGHIRWXY/LB1",
+      "first_seen_utc": "2026-12-26T13:26:20Z",
+      "last_seen_utc": "2026-12-26T13:26:20Z",
+      "seen_count": 1
+    },
     {
       "key": "1dd9aeda4d050be2ae06a7d3c886217e1585e42e",
       "base": "BLY24X|-|-|-",
