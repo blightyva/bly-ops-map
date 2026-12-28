@@ -1,6 +1,17 @@
 {
-  "updated_utc": "2026-12-28T02:55:58Z",
+  "updated_utc": "2026-12-28T11:00:06Z",
   "flights": [
+    {
+      "key": "65fecab35ffaef8868118403b1d41894911496e4",
+      "base": "BLY3208|LEBL|EGKK|B789/H-SDE1E2E3FGHIJ2J3J4J5M1RWXY/LB1D1",
+      "callsign": "BLY3208",
+      "departure": "LEBL",
+      "destination": "EGKK",
+      "aircraft": "B789/H-SDE1E2E3FGHIJ2J3J4J5M1RWXY/LB1D1",
+      "first_seen_utc": "2026-12-28T11:00:06Z",
+      "last_seen_utc": "2026-12-28T11:00:06Z",
+      "seen_count": 1
+    },
     {
       "key": "4d9df0072f84e15a9d1adbc78174b847c8a6f98b",
       "base": "BLY2207|EGCC|LEBL|B789/H-SDE1E2E3FGHIJ2J3J4J5M1RWXY/LB1D1",
