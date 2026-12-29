@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-28T21:26:34Z",
+  "updated_utc": "2026-12-29T03:55:41Z",
   "flights": [
     {
       "key": "65fecab35ffaef8868118403b1d41894911496e4",
@@ -978,17 +978,6 @@
       "aircraft": "CONC/H-SDFHIRW/L",
       "first_seen_utc": "2026-09-30T20:19:56Z",
       "last_seen_utc": "2026-09-30T20:19:56Z",
-      "seen_count": 1
-    },
-    {
-      "key": "91177447d69b7175ecba565e7e8c80564266448f",
-      "base": "BLY1137|EGPA|EGGP|E175/M-SDE3GILORVW/S",
-      "callsign": "BLY1137",
-      "departure": "EGPA",
-      "destination": "EGGP",
-      "aircraft": "E175/M-SDE3GILORVW/S",
-      "first_seen_utc": "2026-09-30T02:23:09Z",
-      "last_seen_utc": "2026-09-30T02:23:09Z",
       "seen_count": 1
     }
   ]
