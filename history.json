@@ -1,6 +1,17 @@
 {
-  "updated_utc": "2027-01-02T07:15:22Z",
+  "updated_utc": "2027-01-02T14:39:19Z",
   "flights": [
+    {
+      "key": "ff276b49a8bf765838fdf3214fc028bfdd520220",
+      "base": "BLY3205|EGKK|LEMD|B789/H-SDE1E2E3FGHIJ2J3J4J5M1RWXY/LB1D1",
+      "callsign": "BLY3205",
+      "departure": "EGKK",
+      "destination": "LEMD",
+      "aircraft": "B789/H-SDE1E2E3FGHIJ2J3J4J5M1RWXY/LB1D1",
+      "first_seen_utc": "2027-01-02T14:39:19Z",
+      "last_seen_utc": "2027-01-02T14:39:19Z",
+      "seen_count": 1
+    },
     {
       "key": "65fecab35ffaef8868118403b1d41894911496e4",
       "base": "BLY3208|LEBL|EGKK|B789/H-SDE1E2E3FGHIJ2J3J4J5M1RWXY/LB1D1",
@@ -890,17 +901,6 @@
       "aircraft": "A320/M-SDE3FGHIRWY/LB1",
       "first_seen_utc": "2026-10-04T17:52:26Z",
       "last_seen_utc": "2026-10-04T17:52:26Z",
-      "seen_count": 1
-    },
-    {
-      "key": "4c7594c6b8b2fa8ac901a3d88d22e8c433a0bb94",
-      "base": "BLY135|EGGP|EIDW|B789/H-SDE1E2E3FGHIJ2J3J4J5M1RWXY/LB1D1",
-      "callsign": "BLY135",
-      "departure": "EGGP",
-      "destination": "EIDW",
-      "aircraft": "B789/H-SDE1E2E3FGHIJ2J3J4J5M1RWXY/LB1D1",
-      "first_seen_utc": "2026-10-04T13:47:22Z",
-      "last_seen_utc": "2026-10-04T13:47:22Z",
       "seen_count": 1
     }
   ]
